@@ -1,0 +1,5 @@
+nicho_oculto,modelo,n,eventos,brier,log_loss,calibracion,dif,dif_bajo,dif_alto,veredicto,brier_mercado
+cripto,"Recalibración (logística, solo precio)",25,10,0.1546,0.4648,0.1323,0.0012,-0.0045,0.0108,sin diferencia demostrable,0.1534
+geopolitica,"Recalibración (logística, solo precio)",143,47,0.1744,0.5686,0.141,0.0043,-0.0054,0.0139,sin diferencia demostrable,0.1701
+ia,"Recalibración (logística, solo precio)",298,60,0.1698,0.5128,0.0411,0.0002,-0.0002,0.0007,sin diferencia demostrable,0.1696
+tasas_inflacion,"Recalibración (logística, solo precio)",213,61,0.1896,0.5543,0.1133,0.0009,-0.001,0.0029,sin diferencia demostrable,0.1887

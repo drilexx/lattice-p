@@ -1,0 +1,5 @@
+modelo,n,eventos,brier,log_loss,calibracion,dif,dif_bajo,dif_alto,veredicto
+Mercado sin cambios,160,160,0.1847,0.548,0.0742,0.0,0.0,0.0,referencia
+Tasa base (sin mirar el caso),160,160,0.2787,0.7575,0.1736,0.094,0.0543,0.1346,peor que el mercado
+"Claude Haiku 5.5, sin noticias",160,160,0.294,0.836,0.2356,0.1093,0.0654,0.153,peor que el mercado
+"Mitad mercado, mitad Claude",160,160,0.2138,0.6161,0.1355,0.0291,0.0086,0.0483,peor que el mercado

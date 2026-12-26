@@ -1,0 +1,8 @@
+corte,valor,modelo,n,eventos,brier,log_loss,calibracion,dif,dif_bajo,dif_alto,veredicto,brier_mercado
+nicho,cripto,"Recalibración (logística, solo precio)",25,10,0.1554,0.4667,0.1353,0.002,-0.0055,0.0147,sin diferencia demostrable,0.1534
+nicho,geopolitica,"Recalibración (logística, solo precio)",143,47,0.1708,0.5344,0.0959,0.0006,-0.0027,0.0042,sin diferencia demostrable,0.1701
+nicho,ia,"Recalibración (logística, solo precio)",298,60,0.1714,0.5191,0.0662,0.0019,-0.0008,0.0048,sin diferencia demostrable,0.1696
+nicho,tasas_inflacion,"Recalibración (logística, solo precio)",213,61,0.1909,0.5573,0.1191,0.0022,-0.0003,0.0049,sin diferencia demostrable,0.1887
+horizonte,7,"Recalibración (logística, solo precio)",252,141,0.1724,0.5323,0.068,0.0007,-0.0013,0.0028,sin diferencia demostrable,0.1718
+horizonte,14,"Recalibración (logística, solo precio)",282,151,0.186,0.5481,0.0759,0.0027,0.0005,0.0049,peor que el mercado,0.1832
+horizonte,30,"Recalibración (logística, solo precio)",145,74,0.1666,0.502,0.082,0.0016,-0.0016,0.0051,sin diferencia demostrable,0.1651

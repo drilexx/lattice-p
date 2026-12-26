@@ -1,0 +1,36 @@
+{
+ "mercados": 986,
+ "decisiones": 1756,
+ "eventos": 516,
+ "elegido": "Mercado sin cambios",
+ "mejor_entrenado": "Recalibración (logística, solo precio)",
+ "tramos": {
+  "entreno": {
+   "filas": 639,
+   "eventos": 210
+  },
+  "validacion": {
+   "filas": 297,
+   "eventos": 99
+  },
+  "prueba": {
+   "filas": 679,
+   "eventos": 178
+  }
+ },
+ "validacion_brier": {
+  "Mercado sin cambios": 0.1421,
+  "Recalibración (logística, solo precio)": 0.1447,
+  "Regresión logística": 0.1494,
+  "Vecinos cercanos (k = 50)": 0.1568,
+  "Bosque aleatorio": 0.1559,
+  "Árboles potenciados": 0.1464
+ },
+ "pesos_mezcla": {
+  "peso_mercado": 0.919,
+  "peso_claude": 0.153,
+  "n_ajuste": 82,
+  "n_medicion": 71
+ },
+ "marcados_por_guardia": 38
+}

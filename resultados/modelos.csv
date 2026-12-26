@@ -1,0 +1,9 @@
+modelo,n,eventos,brier,log_loss,calibracion,dif,dif_bajo,dif_alto,veredicto
+Mercado sin cambios,679,178,0.1751,0.5259,0.0457,0.0,0.0,0.0,referencia
+Chronos-3 (serie),679,178,0.1865,0.5539,0.0494,0.0114,0.0037,0.0193,peor que el mercado
+"Recalibración (logística, solo precio)",679,178,0.1768,0.5324,0.0676,0.0017,-0.0,0.0035,sin diferencia demostrable
+Regresión logística,679,178,0.1773,0.5302,0.0626,0.0022,-0.001,0.0054,sin diferencia demostrable
+Vecinos cercanos (k = 50),679,178,0.186,0.5532,0.0798,0.0109,0.0031,0.0186,peor que el mercado
+Bosque aleatorio,679,178,0.176,0.5306,0.054,0.0009,-0.0031,0.0048,sin diferencia demostrable
+Árboles potenciados,679,178,0.1809,0.5415,0.0622,0.0058,0.0015,0.01,peor que el mercado
+"Recalibración (logística, solo precio) + guardia",679,178,0.1768,0.5326,0.0665,0.0017,-0.0001,0.0034,sin diferencia demostrable

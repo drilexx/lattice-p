@@ -1,0 +1,488 @@
+{
+ "tope": 60,
+ "llamadas": [
+  {
+   "n": 1,
+   "etiqueta": "juicio_01",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 14.4,
+   "costo_usd_estimado": 0.0026985000000000004
+  },
+  {
+   "n": 2,
+   "etiqueta": "juicio_02",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 13.8,
+   "costo_usd_estimado": 0.0024362
+  },
+  {
+   "n": 3,
+   "etiqueta": "juicio_03",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 14.4,
+   "costo_usd_estimado": 0.0025074
+  },
+  {
+   "n": 4,
+   "etiqueta": "juicio_04",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 15.1,
+   "costo_usd_estimado": 0.0027064000000000003
+  },
+  {
+   "n": 5,
+   "etiqueta": "juicio_05",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 14.6,
+   "costo_usd_estimado": 0.0024723
+  },
+  {
+   "n": 6,
+   "etiqueta": "juicio_06",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 14.4,
+   "costo_usd_estimado": 0.0024263
+  },
+  {
+   "n": 7,
+   "etiqueta": "juicio_07",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 16.8,
+   "costo_usd_estimado": 0.002831
+  },
+  {
+   "n": 8,
+   "etiqueta": "juicio_08",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 12.1,
+   "costo_usd_estimado": 0.0024568000000000003
+  },
+  {
+   "n": 9,
+   "etiqueta": "juicio_09",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 18.7,
+   "costo_usd_estimado": 0.0031245000000000005
+  },
+  {
+   "n": 10,
+   "etiqueta": "juicio_10",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 16.6,
+   "costo_usd_estimado": 0.0028929000000000003
+  },
+  {
+   "n": 11,
+   "etiqueta": "filtro_examen1_clasificador",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 11.9,
+   "costo_usd_estimado": 0.0013378
+  },
+  {
+   "n": 12,
+   "etiqueta": "filtro_examen1_revisor",
+   "modelo": "claude-sonnet-5-6",
+   "estado": "falla",
+   "segundos": 189.4,
+   "costo_usd_estimado": 0.006418,
+   "error": "API Error: Response stalled mid-stream. The response above may be incomplete."
+  },
+  {
+   "n": 13,
+   "etiqueta": "filtro_examen1_revisor",
+   "modelo": "claude-sonnet-5-6",
+   "estado": "ok",
+   "segundos": 16.9,
+   "costo_usd_estimado": 0.0207175
+  },
+  {
+   "n": 14,
+   "etiqueta": "filtro_examen2_clasificador",
+   "modelo": "claude-haiku-5-5",
+   "estado": "falla",
+   "segundos": 184.7,
+   "costo_usd_estimado": 0.00026944,
+   "error": "API Error: Response stalled mid-stream. The response above may be incomplete."
+  },
+  {
+   "n": 15,
+   "etiqueta": "filtro_examen2_revisor",
+   "modelo": "claude-sonnet-5-6",
+   "estado": "falla",
+   "segundos": 185.4,
+   "costo_usd_estimado": 0.0052532,
+   "error": "API Error: Response stalled mid-stream. The response above may be incomplete."
+  },
+  {
+   "n": 16,
+   "etiqueta": "filtro_examen2_revisor",
+   "modelo": "claude-sonnet-5-6",
+   "estado": "ok",
+   "segundos": 13.4,
+   "costo_usd_estimado": 0.0168283
+  },
+  {
+   "n": 17,
+   "etiqueta": "filtro_examen2_clasificador",
+   "modelo": "claude-haiku-5-5",
+   "estado": "falla",
+   "segundos": 187.2,
+   "costo_usd_estimado": 2.415e-05,
+   "error": "API Error: Response stalled mid-stream. The response above may be incomplete."
+  },
+  {
+   "n": 18,
+   "etiqueta": "filtro_examen2_clasificador",
+   "modelo": "claude-haiku-5-5",
+   "estado": "falla",
+   "segundos": 186.2,
+   "costo_usd_estimado": 2.415e-05,
+   "error": "API Error: Response stalled mid-stream. The response above may be incomplete."
+  },
+  {
+   "n": 19,
+   "etiqueta": "filtro_examen3_clasificador",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 13.2,
+   "costo_usd_estimado": 0.00143594
+  },
+  {
+   "n": 20,
+   "etiqueta": "filtro_examen3_revisor",
+   "modelo": "claude-sonnet-5-6",
+   "estado": "ok",
+   "segundos": 12.8,
+   "costo_usd_estimado": 0.020933200000000002
+  },
+  {
+   "n": 21,
+   "etiqueta": "filtro_examen2_clasificador",
+   "modelo": "claude-haiku-5-5",
+   "estado": "falla",
+   "segundos": 75.0,
+   "costo_usd_estimado": null,
+   "error": "sin respuesta en 75 segundos"
+  },
+  {
+   "n": 22,
+   "etiqueta": "filtro_examen2_clasificador",
+   "modelo": "claude-haiku-5-5",
+   "estado": "falla",
+   "segundos": 75.0,
+   "costo_usd_estimado": null,
+   "error": "sin respuesta en 75 segundos"
+  },
+  {
+   "n": 23,
+   "etiqueta": "filtro_examen2_clasificador",
+   "modelo": "claude-haiku-5-5",
+   "estado": "falla",
+   "segundos": 75.0,
+   "costo_usd_estimado": null,
+   "error": "sin respuesta en 75 segundos"
+  },
+  {
+   "n": 24,
+   "etiqueta": "filtro_examen2_clasificadora",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 8.1,
+   "costo_usd_estimado": 0.00066894
+  },
+  {
+   "n": 25,
+   "etiqueta": "filtro_examen2_clasificadorb",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 9.8,
+   "costo_usd_estimado": 0.0009458400000000001
+  },
+  {
+   "n": 26,
+   "etiqueta": "filtro_vivo1_clasificador",
+   "modelo": "claude-haiku-5-5",
+   "estado": "falla",
+   "segundos": 75.1,
+   "costo_usd_estimado": null,
+   "error": "sin respuesta en 75 segundos"
+  },
+  {
+   "n": 27,
+   "etiqueta": "filtro_vivo1_revisor",
+   "modelo": "claude-sonnet-5-6",
+   "estado": "falla",
+   "segundos": 75.1,
+   "costo_usd_estimado": null,
+   "error": "sin respuesta en 75 segundos"
+  },
+  {
+   "n": 28,
+   "etiqueta": "filtro_vivo1_clasificadora",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 11.2,
+   "costo_usd_estimado": 0.00178274
+  },
+  {
+   "n": 29,
+   "etiqueta": "filtro_vivo1_revisora",
+   "modelo": "claude-sonnet-5-6",
+   "estado": "ok",
+   "segundos": 62.4,
+   "costo_usd_estimado": 0.029409200000000003
+  },
+  {
+   "n": 30,
+   "etiqueta": "filtro_vivo1_clasificadorb",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 13.4,
+   "costo_usd_estimado": 0.00207104
+  },
+  {
+   "n": 31,
+   "etiqueta": "filtro_vivo1_revisorb",
+   "modelo": "claude-sonnet-5-6",
+   "estado": "ok",
+   "segundos": 16.5,
+   "costo_usd_estimado": 0.0303552
+  },
+  {
+   "n": 32,
+   "etiqueta": "filtro_vivo2_clasificador",
+   "modelo": "claude-haiku-5-5",
+   "estado": "falla",
+   "segundos": 75.0,
+   "costo_usd_estimado": null,
+   "error": "sin respuesta en 75 segundos"
+  },
+  {
+   "n": 33,
+   "etiqueta": "filtro_vivo2_revisor",
+   "modelo": "claude-sonnet-5-6",
+   "estado": "ok",
+   "segundos": 13.6,
+   "costo_usd_estimado": 0.023315200000000005
+  },
+  {
+   "n": 34,
+   "etiqueta": "filtro_vivo2_clasificadora",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 8.7,
+   "costo_usd_estimado": 0.00068864
+  },
+  {
+   "n": 35,
+   "etiqueta": "filtro_vivo2_clasificadorb",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 11.3,
+   "costo_usd_estimado": 0.00099024
+  },
+  {
+   "n": 36,
+   "etiqueta": "vivo_juicio",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 16.4,
+   "costo_usd_estimado": 0.0033582000000000004
+  },
+  {
+   "n": 37,
+   "etiqueta": "filtro_vivo1_revisora",
+   "modelo": "claude-sonnet-5-6",
+   "estado": "ok",
+   "segundos": 15.2,
+   "costo_usd_estimado": 0.017941699999999998
+  },
+  {
+   "n": 38,
+   "etiqueta": "filtro_vivo1_clasificadora",
+   "modelo": "claude-haiku-5-5",
+   "estado": "falla",
+   "segundos": 75.0,
+   "costo_usd_estimado": null,
+   "error": "sin respuesta en 75 segundos"
+  },
+  {
+   "n": 39,
+   "etiqueta": "filtro_vivo1_revisorb",
+   "modelo": "claude-sonnet-5-6",
+   "estado": "falla",
+   "segundos": 75.0,
+   "costo_usd_estimado": null,
+   "error": "sin respuesta en 75 segundos"
+  },
+  {
+   "n": 40,
+   "etiqueta": "filtro_vivo1_clasificadoraa",
+   "modelo": "claude-haiku-5-5",
+   "estado": "falla",
+   "segundos": 75.1,
+   "costo_usd_estimado": null,
+   "error": "sin respuesta en 75 segundos"
+  },
+  {
+   "n": 41,
+   "etiqueta": "filtro_vivo1_revisorba",
+   "modelo": "claude-sonnet-5-6",
+   "estado": "falla",
+   "segundos": 75.0,
+   "costo_usd_estimado": null,
+   "error": "sin respuesta en 75 segundos"
+  },
+  {
+   "n": 42,
+   "etiqueta": "filtro_vivo1_clasificadoraaa",
+   "modelo": "claude-haiku-5-5",
+   "estado": "falla",
+   "segundos": 75.0,
+   "costo_usd_estimado": null,
+   "error": "sin respuesta en 75 segundos"
+  },
+  {
+   "n": 43,
+   "etiqueta": "filtro_vivo1_revisorbaa",
+   "modelo": "claude-sonnet-5-6",
+   "estado": "ok",
+   "segundos": 5.5,
+   "costo_usd_estimado": 0.006875200000000001
+  },
+  {
+   "n": 44,
+   "etiqueta": "filtro_vivo1_revisorbab",
+   "modelo": "claude-sonnet-5-6",
+   "estado": "ok",
+   "segundos": 6.3,
+   "costo_usd_estimado": 0.0102152
+  },
+  {
+   "n": 45,
+   "etiqueta": "filtro_vivo1_revisorbb",
+   "modelo": "claude-sonnet-5-6",
+   "estado": "falla",
+   "segundos": 75.0,
+   "costo_usd_estimado": null,
+   "error": "sin respuesta en 75 segundos"
+  },
+  {
+   "n": 46,
+   "etiqueta": "filtro_vivo1_clasificadoraaaa",
+   "modelo": "claude-haiku-5-5",
+   "estado": "falla",
+   "segundos": 75.0,
+   "costo_usd_estimado": null,
+   "error": "sin respuesta en 75 segundos"
+  },
+  {
+   "n": 47,
+   "etiqueta": "filtro_vivo1_revisorbba",
+   "modelo": "claude-sonnet-5-6",
+   "estado": "ok",
+   "segundos": 6.4,
+   "costo_usd_estimado": 0.008621199999999999
+  },
+  {
+   "n": 48,
+   "etiqueta": "filtro_vivo1_revisorbbb",
+   "modelo": "claude-sonnet-5-6",
+   "estado": "ok",
+   "segundos": 6.2,
+   "costo_usd_estimado": 0.009983200000000001
+  },
+  {
+   "n": 49,
+   "etiqueta": "filtro_vivo1_clasificadoraaab",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 6.6,
+   "costo_usd_estimado": 0.00037874
+  },
+  {
+   "n": 50,
+   "etiqueta": "filtro_vivo1_clasificadoraab",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 6.5,
+   "costo_usd_estimado": 0.00066074
+  },
+  {
+   "n": 51,
+   "etiqueta": "filtro_vivo1_clasificadorab",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 7.0,
+   "costo_usd_estimado": 0.00086384
+  },
+  {
+   "n": 52,
+   "etiqueta": "filtro_vivo1_clasificadorb",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 11.0,
+   "costo_usd_estimado": 0.00172984
+  },
+  {
+   "n": 53,
+   "etiqueta": "filtro_vivo2_revisor",
+   "modelo": "claude-sonnet-5-6",
+   "estado": "ok",
+   "segundos": 14.2,
+   "costo_usd_estimado": 0.0213272
+  },
+  {
+   "n": 54,
+   "etiqueta": "filtro_vivo2_clasificadora",
+   "modelo": "claude-haiku-5-5",
+   "estado": "falla",
+   "segundos": 75.0,
+   "costo_usd_estimado": null,
+   "error": "sin respuesta en 75 segundos"
+  },
+  {
+   "n": 55,
+   "etiqueta": "filtro_vivo2_clasificadoraa",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 8.6,
+   "costo_usd_estimado": 0.00062624
+  },
+  {
+   "n": 56,
+   "etiqueta": "filtro_vivo2_clasificadorab",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 8.3,
+   "costo_usd_estimado": 0.00059024
+  },
+  {
+   "n": 57,
+   "etiqueta": "filtro_vivo2_clasificadorb",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 10.2,
+   "costo_usd_estimado": 0.0009223400000000001
+  },
+  {
+   "n": 58,
+   "etiqueta": "vivo_juicio",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 16.5,
+   "costo_usd_estimado": 0.0031868
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+id,nicho,evento,pregunta,t0,fin_programado,mercado,serie,recalibracion,logistica,claude
+5154351,tasas_inflacion,fed-decisions-oct-jan,Will the Fed Pause-Hike-Hike in the next three decisions (Oct-Dec-Jan)?,2026-12-26 15:40:51+00:00,2027-01-27 23:59:00+00:00,0.897,0.7577,0.9204,0.9142,0.03
+6071562,tasas_inflacion,how-high-will-5-year-treasury-yield-go-before-2027,Will the 5-year Treasury yield hit 5.00% before 2027?,2026-12-26 15:40:51+00:00,2027-01-01 04:59:00+00:00,0.085,0.1126,0.0739,0.0987,0.03
+3247712,tasas_inflacion,how-many-dissent-at-the-january-fed-meeting-20260730001232359,Will no one dissent the January Fed decision?,2026-12-26 15:40:51+00:00,2027-01-28 04:59:00+00:00,0.61,0.584,0.6379,0.6218,0.3
+1132795,tasas_inflacion,china-annual-inflation-2026,Will China's annual inflation in 2026 be between 0.6% and 1.0%?,2026-12-26 15:40:51+00:00,2027-01-10 00:00:00+00:00,0.29,0.3617,0.288,0.2884,0.2
+2069849,tasas_inflacion,us-economic-state-at-the-end-of-2026,Will the US economy be overheating at the end of 2026?,2026-12-26 15:40:51+00:00,2027-02-01 04:59:00+00:00,0.0915,0.1659,0.0802,0.1061,0.2
+1250464,tasas_inflacion,south-africa-annual-inflation-2026,Will South African inflation be between 4.7% and 5.0% in 2026?,2026-12-26 15:40:51+00:00,2027-01-21 04:59:00+00:00,0.8445,0.708,0.8733,0.8597,0.08
+1353325,tasas_inflacion,mexico-annual-inflation-2026,Will Mexico’s 2026 Annual Inflation be between 4.00% and 4.49%?,2026-12-26 15:40:51+00:00,2027-01-09 04:59:00+00:00,0.08,0.312,0.0691,0.0622,0.22
+1348502,tasas_inflacion,south-korea-annual-inflation-2026,Will South Korea’s 2026 Annual Inflation be at least 3.0%?,2026-12-26 15:40:51+00:00,2027-01-01 04:59:00+00:00,0.0745,0.0851,0.0638,0.0924,0.2
+1132823,tasas_inflacion,argentina-annual-inflation-2026,Will Argentina’s annual inflation in 2026 be between 30% and 34.9%?,2026-12-26 15:40:51+00:00,2027-01-11 04:59:00+00:00,0.855,0.8659,0.883,0.8318,0.15
+6072056,ia,will-anthropics-valuation-hit-by-december-31,Will Anthropic's valuation hit (HIGH) $2.25T by December 31?,2026-12-26 15:40:51+00:00,2027-01-05 04:59:00+00:00,0.2965,0.3522,0.2951,0.2732,0.08
+2431412,ia,which-company-has-best-ai-model-end-of-2026,Will Google have the best AI model at the end of December 2026?,2026-12-26 15:40:51+00:00,2027-01-01 04:59:00+00:00,0.054,0.09,0.0447,0.0697,0.45
+7278011,ia,h100-average-rental-price-in-january-2027,Will the average Ornn H100 rental price in January 2027 be above $2.30?,2026-12-26 15:40:51+00:00,2027-02-01 04:59:00+00:00,0.935,0.6177,0.9525,0.9684,0.4
+7276619,ia,h100-average-rental-price-in-december-2026,Will the average Ornn H100 rental price in December 2026 be above $2.80?,2026-12-26 15:40:51+00:00,2027-01-01 04:59:00+00:00,0.115,0.2541,0.1033,0.0981,0.25
+7277658,ia,b300-average-rental-price-in-january-2027,Will the average Ornn B300 rental price in January 2027 be above $9.00?,2026-12-26 15:40:51+00:00,2027-02-01 04:59:00+00:00,0.845,0.5799,0.8738,0.9015,0.35
+4418556,ia,which-math-problems-will-ai-solve-in-2026,AI lab announces twin prime conjecture solution in 2026?,2026-12-26 15:40:51+00:00,2027-01-01 04:59:00+00:00,0.0525,0.0643,0.0433,0.072,0.01
+7362309,ia,h200-average-rental-price-in-december-2026,Will the average Ornn H200 rental price in December 2026 be above $5.50?,2026-12-26 15:40:51+00:00,2027-01-01 04:59:00+00:00,0.0525,0.3745,0.0433,0.0271,0.2
+7362379,ia,h200-average-rental-price-in-january-2027,Will the average Ornn H200 rental price in January 2027 be above $5.00?,2026-12-26 15:40:51+00:00,2027-02-01 04:59:00+00:00,0.285,0.3334,0.2825,0.3286,0.25
+7277902,ia,b200-average-rental-price-in-january-2027,Will the average Ornn B200 rental price in January 2027 be above $9.50?,2026-12-26 15:40:51+00:00,2027-02-01 04:59:00+00:00,0.055,0.0889,0.0456,0.0831,0.2
+7612069,cripto,what-price-will-bitcoin-hit-in-december-2026,"Will Bitcoin dip to $42,500 in December?",2026-12-26 15:40:51+00:00,2027-01-01 05:00:00+00:00,0.0655,0.2305,0.0553,0.0561,0.06
+7488575,geopolitica,us-iran-effective-ceasefire-continues-throughptptpt-20261130,"US x Iran effective ceasefire continues through December 31, 2026?",2026-12-26 15:40:51+00:00,2027-01-01 04:59:00+00:00,0.905,0.8436,0.9273,0.8775,0.85
